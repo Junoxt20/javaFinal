@@ -1,0 +1,11 @@
+used_last_id: 10
+show_sort_field: name
+show_weight: true
+show_sort_order: asc
+show_name: true
+show_price: true
+show_catalog: true
+show_count: true
+show_brand: true
+show_default_perpage: 4
+verify_string: 12345
